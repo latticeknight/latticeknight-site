@@ -35,6 +35,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Test production health checks with local responses
+        run: node --test scripts/check-production.test.mjs
+
       - name: Type-check
         run: npm run typecheck
 
